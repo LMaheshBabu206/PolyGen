@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+generated_assets/
+*.log
+.DS_Store
+Thumbs.db
